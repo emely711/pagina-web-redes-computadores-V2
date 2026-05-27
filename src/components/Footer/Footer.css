@@ -1,0 +1,125 @@
+footer {
+    background-color: var(--header-text-blue);
+    color: #FFFFFF;
+    width: 100%;
+}
+
+.footer-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between; /* Esparce las 3 columnas en la pantalla */
+    padding: 50px 30px;
+    width: 100%;
+    max-width: 1150px; /* Límite perfecto de laptop */
+    margin: 0 auto;
+    gap: 40px;
+}
+
+/* Cajas individuales de cada columna */
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 1; /* Hace que las columnas midan más o menos lo mismo */
+}
+
+.titulo-footer {
+    font-family: 'Open Sans', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 26px !important;
+    color: #FFFFFF !important; 
+    line-height: normal; 
+    margin: 0;
+}
+
+.subtitulo-footer {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    color: #A8D1F0; /* Color celeste suave para no competir con el blanco */
+    line-height: 1.6;
+    max-width: 280px;
+}
+
+/* Columna de contacto */
+.footer-col:nth-child(2) {
+    gap: 20px; /* Un poco más de espacio entre el correo y el teléfono */
+}
+
+.footer-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-box img {
+    width: 40px; 
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-box p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    color: #FFFFFF; 
+    margin: 0;
+}
+
+.footer-box .label { font-weight: 600; color: #FFC107; /* Amarillito para resaltar */ }
+
+/* Columna de Redes Sociales */
+.titulo-redes {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #FFC107;
+    margin-bottom: 5px;
+}
+
+.redes-iconos {
+    display: flex;
+    gap: 15px;
+}
+
+/* Estilo súper pro para los botones de redes */
+.redes-iconos a {
+    color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%; /* Círculos perfectos */
+    transition: all 0.3s ease;
+}
+
+.redes-iconos a:hover {
+    background-color: #FFC107; /* Se pintan de amarillo al pasar el mouse */
+    color: #163E82;
+    transform: translateY(-4px); /* Saltan un poquito */
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 13px;
+    color: #FFFFFF; 
+}
+
+/* Responsivo para móviles */
+@media (max-width: 850px) {
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 50px;
+    }
+    .subtitulo-footer {
+        max-width: 100%;
+    }
+    .footer-col {
+        align-items: center;
+    }
+}

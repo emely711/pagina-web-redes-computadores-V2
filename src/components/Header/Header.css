@@ -1,0 +1,51 @@
+header {
+    background-color: var(--header-bg);
+    height: 73px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 1500px;
+    padding: 0 40px;
+}
+
+header nav svg {
+    width: 46px;
+    height: auto;
+    margin-right: 12px;
+}
+
+header nav h1 {
+    color: var(--header-text-blue);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.2;
+    width: 100px;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 50px;
+    margin-left: auto;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--header-text-blue);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+    header nav ul { display: none; }
+}

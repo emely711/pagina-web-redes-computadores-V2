@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@400;500&family=Roboto:wght@400;700;900&display=swap');
+
+:root {
+    --header-bg: #FFC107;
+    --header-text-blue: #163E82;
+    --intro-bg: #163E82;
+    --intro-btn: #FF9800;
+    --fondo-quienes: #F4F9FF; 
+    --fondo-temario: #E9F3FE; 
+    --celeste-temario: #A8D1F0;
+    --fondo-tarjetas: #CDE3F7; 
+}
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    background-color: #FFFFFF; 
+    font-family: 'Open Sans', sans-serif;
+    overflow-x: hidden; 
+}
+
+#root {
+    width: 100%; /* Volvemos al 100% real */
+}
